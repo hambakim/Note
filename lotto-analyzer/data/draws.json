@@ -20078,5 +20078,21 @@
   "first_prize_amount": 2038660849,
   "first_prize_winners": 14,
   "source": "네이버"
+ },
+ {
+  "round": 1256,
+  "date": "2026-12-26",
+  "numbers": [
+   9,
+   10,
+   15,
+   21,
+   23,
+   40
+  ],
+  "bonus": 28,
+  "first_prize_amount": 2011547200,
+  "first_prize_winners": 15,
+  "source": "네이버"
  }
 ]
